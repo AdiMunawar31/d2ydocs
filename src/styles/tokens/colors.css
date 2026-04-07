@@ -1,0 +1,20 @@
+/* Color Design Tokens — reference file
+   All colors are defined in globals.css via @theme.
+   This file documents the palette for tooling/reference. */
+
+/*
+  primary:           #0050d4
+  primary-dim:       #0046bb
+  primary-container: #7b9cff
+  secondary:         #b80438
+  secondary-container: #ffc2c5
+  tertiary:          #6f5900
+  tertiary-container: #fed01b
+  error:             #b41340
+  error-container:   #f74b6d
+  surface:           #f5f6ff
+  on-surface:        #282f3f
+  on-surface-variant: #545b6d
+  outline:           #707789
+  outline-variant:   #a6adc1
+*/

@@ -1,0 +1,2 @@
+// navbar composed component
+export {};

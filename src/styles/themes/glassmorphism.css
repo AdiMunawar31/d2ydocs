@@ -1,0 +1,7 @@
+/* Glassmorphism Theme Overrides */
+[data-theme="glassmorphism"] {
+  --glass-bg: rgba(255, 255, 255, 0.15);
+  --glass-border: rgba(255, 255, 255, 0.3);
+  --glass-blur: 12px;
+  --glass-blur-lg: 24px;
+}

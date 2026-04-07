@@ -1,0 +1,2 @@
+// pricing pattern feature
+export {};

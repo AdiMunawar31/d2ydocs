@@ -1,0 +1,2 @@
+// faq pattern feature
+export {};

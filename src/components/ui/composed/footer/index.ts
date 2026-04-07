@@ -1,0 +1,2 @@
+// footer composed component
+export {};

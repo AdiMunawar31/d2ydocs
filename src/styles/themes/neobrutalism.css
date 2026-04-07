@@ -1,0 +1,8 @@
+/* Neobrutalism Theme Overrides */
+[data-theme="neobrutalism"] {
+  --border-width: 2px;
+  --border-color: #000000;
+  --shadow-hard: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+  --shadow-hard-lg: 8px 8px 0px 0px rgba(0, 0, 0, 1);
+  --radius-override: 0px;
+}

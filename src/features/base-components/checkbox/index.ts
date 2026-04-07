@@ -1,0 +1,2 @@
+// checkbox docs feature
+export {};

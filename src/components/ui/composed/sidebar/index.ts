@@ -1,0 +1,2 @@
+// sidebar composed component
+export {};

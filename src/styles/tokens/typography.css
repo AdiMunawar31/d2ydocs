@@ -1,0 +1,18 @@
+/* Typography Tokens */
+/*
+  Headline family: Manrope (display, h1-h6)
+  Body family:     Inter (body, labels, captions)
+
+  display-lg:  3.5rem   / tight tracking (-0.02em) / extrabold
+  display-md:  2.5rem   / tight tracking / extrabold
+  display-sm:  2rem     / tight tracking / extrabold
+  headline-lg: 1.75rem  / bold
+  headline-md: 1.5rem   / bold
+  headline-sm: 1.25rem  / bold
+  body-lg:     1.125rem / regular / 1.6 line-height
+  body-md:     0.875rem / regular / 1.6 line-height
+  body-sm:     0.75rem  / regular / 1.5 line-height
+  label-lg:    0.875rem / semibold / uppercase tracking
+  label-md:    0.75rem  / bold / uppercase tracking
+  label-sm:    0.625rem / black / uppercase tracking
+*/

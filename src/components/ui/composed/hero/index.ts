@@ -1,0 +1,2 @@
+// hero composed component
+export {};

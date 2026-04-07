@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+/* ============================================
+   D2YDOCS — Design Tokens & Theme System
+   ============================================ */
+
+@theme {
+  /* ── Primary Palette ── */
+  --color-primary: #0050d4;
+  --color-primary-dim: #0046bb;
+  --color-primary-container: #7b9cff;
+  --color-primary-fixed: #7b9cff;
+  --color-primary-fixed-dim: #658eff;
+  --color-on-primary: #f1f2ff;
+  --color-on-primary-container: #001e5a;
+  --color-on-primary-fixed: #000000;
+  --color-on-primary-fixed-variant: #00266e;
+  --color-inverse-primary: #618bff;
+
+  /* ── Secondary Palette ── */
+  --color-secondary: #b80438;
+  --color-secondary-dim: #a20030;
+  --color-secondary-container: #ffc2c5;
+  --color-secondary-fixed: #ffc2c5;
+  --color-secondary-fixed-dim: #ffaeb3;
+  --color-on-secondary: #ffefef;
+  --color-on-secondary-container: #93002a;
+  --color-on-secondary-fixed: #6f001e;
+  --color-on-secondary-fixed-variant: #a40030;
+
+  /* ── Tertiary Palette ── */
+  --color-tertiary: #6f5900;
+  --color-tertiary-dim: #614d00;
+  --color-tertiary-container: #fed01b;
+  --color-tertiary-fixed: #fed01b;
+  --color-tertiary-fixed-dim: #eec200;
+  --color-on-tertiary: #fff2d3;
+  --color-on-tertiary-container: #594700;
+  --color-on-tertiary-fixed: #433500;
+  --color-on-tertiary-fixed-variant: #645000;
+
+  /* ── Error Palette ── */
+  --color-error: #b41340;
+  --color-error-dim: #a70138;
+  --color-error-container: #f74b6d;
+  --color-on-error: #ffefef;
+  --color-on-error-container: #510017;
+
+  /* ── Surface System ── */
+  --color-surface: #f5f6ff;
+  --color-surface-dim: #c9d4f2;
+  --color-surface-bright: #f5f6ff;
+  --color-surface-variant: #d3dcf9;
+  --color-surface-tint: #0050d4;
+  --color-surface-container: #e1e8ff;
+  --color-surface-container-low: #edf0ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #d9e2fd;
+  --color-surface-container-highest: #d3dcf9;
+
+  /* ── On-Surface ── */
+  --color-on-surface: #282f3f;
+  --color-on-surface-variant: #545b6d;
+  --color-on-background: #282f3f;
+  --color-background: #f5f6ff;
+
+  /* ── Inverse ── */
+  --color-inverse-surface: #070e1d;
+  --color-inverse-on-surface: #969db0;
+
+  /* ── Outline ── */
+  --color-outline: #707789;
+  --color-outline-variant: #a6adc1;
+
+  /* ── Typography ── */
+  --font-family-headline: "Manrope", sans-serif;
+  --font-family-body: "Inter", sans-serif;
+  --font-family-label: "Inter", sans-serif;
+
+  /* ── Border Radius ── */
+  --radius-xs: 0.125rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+  --radius-3xl: 1.5rem;
+  --radius-full: 9999px;
+}
+
+/* ── Base Styles ── */
+body {
+  font-family: var(--font-family-body);
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-headline);
+}
+
+::selection {
+  background-color: var(--color-primary-container);
+  color: var(--color-on-primary-container);
+}
+
+/* ── Material Symbols ── */
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  vertical-align: middle;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-surface-container-low);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-outline-variant);
+  border-radius: 3px;
+}
+
+/* ── Code blocks ── */
+pre code {
+  font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", monospace;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}

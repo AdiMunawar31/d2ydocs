@@ -1,0 +1,5 @@
+/* Soft UI Theme Overrides */
+[data-theme="soft-ui"] {
+  --shadow-neumorphic-light: 6px 6px 12px #c5cde8, -6px -6px 12px #ffffff;
+  --shadow-neumorphic-inset: inset 4px 4px 8px #c5cde8, inset -4px -4px 8px #ffffff;
+}
